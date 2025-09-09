@@ -1,0 +1,15 @@
+.Input__Container {
+  display: flex;
+  flex-direction: column;
+
+}
+
+.Container__label {
+  font-size: 18px;
+  margin-bottom: 3px;
+}
+
+.Container__input {
+  font-size: 16px;
+  color: black;
+}
